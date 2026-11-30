@@ -31,12 +31,15 @@ All documents are bilingual (English / Spanish).
 | FS-LOG-01 | Cold Storage Temperature Log | PDF |
 | FS-LOG-02 | Daily Restroom Sanitation Log | PDF |
 | FS-LOG-03 | Daily Sanitation Monitoring Record | PDF |
+| FS-LOG-04 | Receiving Log | PDF + Word |
 | FS-SOP-01 | Restroom Cleaning and Sanitization | PDF + Word |
 | FS-SOP-02 | Cold Storage and Temperature Control | PDF + Word |
 | FS-SOP-03 | 3-Compartment Sink Warewashing and Sanitization | PDF + Word |
 | FS-SOP-04 | Cross-Contamination Prevention (also referenced as FSGF-SOP-003) | PDF + Word |
+| FS-SOP-05 | Area Ownership System | PDF + Word |
 | FSGF-CHK-002 | 50-Point Sanitation Checklist | PDF + Word |
 | FSGF-CAR-001 | Corrective Action Record | PDF + Word |
+| Annex A | Area Owner Sign (annex to FS-SOP-05) | PDF |
 
 The 50-point checklist covers cold storage, restroom cleaning, 3-compartment sink warewashing, cross-contamination prevention, personal hygiene and food handling, and cleaning, verification and records. The pass threshold is **90% (at least 45 of 50 points)**.
 
