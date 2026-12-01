@@ -2,8 +2,8 @@
 
 **Author:** Jose Roberto Tejeda Valdez
 **Food Safety Governance Framework LLC**
-**Website:** https://www.foodsafetygovernance.com
-**Email:** info@foodsafetygovernance.com
+**Download the kit (free):** https://github.com/robertotejeda2023/Food-Safety-Methodology/releases/tag/v2.0
+**Email:** foodsafetygovernance@gmail.com
 
 **Version 2, November 2026**
 
@@ -63,7 +63,7 @@ This work is licensed under the Creative Commons Attribution 4.0 International L
 
 ## Links
 
-- Website: https://www.foodsafetygovernance.com
+- Download the kit: https://github.com/robertotejeda2023/Food-Safety-Methodology/releases/tag/v2.0
 - LinkedIn: https://www.linkedin.com/company/food-safety-governance-framework-llc/
 - Facebook: https://www.facebook.com/61596363752691
 
@@ -78,3 +78,4 @@ Sin registro y sin costo. Descarga los archivos, imprímelos, adáptalos con el 
 Roberto también ayuda gratis a los restaurantes a prepararse para su auditoría, adecuándoles manuales, bitácoras, registros o su programa de limpieza con su propio logo, como modelo a prueba. Si un restaurante recibe el apoyo, lo único que se le pediría es una carta de que recibió el apoyo.
 
 Contacto: teléfono 9093464717, roberto.tejeda2023@gmail.com
+
