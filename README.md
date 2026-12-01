@@ -40,6 +40,7 @@ All documents are bilingual (English / Spanish).
 | FSGF-CHK-002 | 50-Point Sanitation Checklist | PDF + Word |
 | FSGF-CAR-001 | Corrective Action Record | PDF + Word |
 | Annex A | Area Owner Sign (annex to FS-SOP-05) | PDF |
+| FSGF-REF-001 | Alignment with the FDA Food Code 2026 | PDF + Word |
 
 The 50-point checklist covers cold storage, restroom cleaning, 3-compartment sink warewashing, cross-contamination prevention, personal hygiene and food handling, and cleaning, verification and records. The pass threshold is **90% (at least 45 of 50 points)**.
 
@@ -66,6 +67,7 @@ This work is licensed under the Creative Commons Attribution 4.0 International L
 - Download the kit: https://github.com/robertotejeda2023/Food-Safety-Methodology/releases/tag/v2.0
 - LinkedIn: https://www.linkedin.com/company/food-safety-governance-framework-llc/
 - Facebook: https://www.facebook.com/61596363752691
+- FDA Food Code 2026 (official source): https://www.fda.gov/food/fda-food-code/food-code-2026
 
 ---
 
